@@ -1,141 +1,150 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 213 149" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <style type="text/css"><![CDATA[
+      /* tikzschemes colour tokens — change --ts-primary / --ts-secondary to recolour. */
+      :root {
+        --ts-primary: #000000;
+        --ts-secondary: #ffffff;
+
+      }
+    ]]></style>
+
     <g transform="matrix(1,0,0,1,-3516.254142,-1788.413054)">
         <g transform="matrix(1.107236,0,0,2.024109,1053.248897,0)">
             <g id="library_linkers" transform="matrix(0.601536,0,0,0.329054,1953.123878,580.219088)">
                 <g transform="matrix(1,0,0,1,3.267641,-9.72627)">
-                    <path d="M762.149,936.262L762.149,1108.004L527.505,1108.004L527.505,958.396L609.425,958.396L640.911,936.262L762.149,936.262Z" style="fill:white;stroke:black;stroke-width:9.38px;"/>
+                    <path d="M762.149,936.262L762.149,1108.004L527.505,1108.004L527.505,958.396L609.425,958.396L640.911,936.262L762.149,936.262Z" style="fill:var(--ts-secondary);stroke:var(--ts-primary);stroke-width:9.38px;"/>
                 </g>
                 <g transform="matrix(1,0,0,1,-21.733011,4.074614)">
-                    <path d="M762.149,936.262L762.149,1108.004L527.505,1108.004L527.505,958.396L609.425,958.396L640.911,936.262L762.149,936.262Z" style="fill:white;stroke:black;stroke-width:9.38px;"/>
+                    <path d="M762.149,936.262L762.149,1108.004L527.505,1108.004L527.505,958.396L609.425,958.396L640.911,936.262L762.149,936.262Z" style="fill:var(--ts-secondary);stroke:var(--ts-primary);stroke-width:9.38px;"/>
                 </g>
                 <g transform="matrix(1,0,0,1,-46.733663,17.875498)">
-                    <path d="M762.149,936.262L762.149,1108.004L527.505,1108.004L527.505,958.396L609.425,958.396L640.911,936.262L762.149,936.262Z" style="fill:white;stroke:black;stroke-width:9.38px;"/>
+                    <path d="M762.149,936.262L762.149,1108.004L527.505,1108.004L527.505,958.396L609.425,958.396L640.911,936.262L762.149,936.262Z" style="fill:var(--ts-secondary);stroke:var(--ts-primary);stroke-width:9.38px;"/>
                 </g>
                 <g transform="matrix(1,0,0,1,-71.734315,31.676382)">
-                    <path d="M762.149,936.262L762.149,1108.004L527.505,1108.004L527.505,958.396L609.425,958.396L640.911,936.262L762.149,936.262Z" style="fill:white;stroke:black;stroke-width:9.38px;"/>
+                    <path d="M762.149,936.262L762.149,1108.004L527.505,1108.004L527.505,958.396L609.425,958.396L640.911,936.262L762.149,936.262Z" style="fill:var(--ts-secondary);stroke:var(--ts-primary);stroke-width:9.38px;"/>
                 </g>
                 <g transform="matrix(-0.241773,-0.418764,0.418764,-0.241773,82.14807,1837.356347)">
                     <g transform="matrix(-1.058071,1.832632,-1.837368,-1.060805,925.622963,1501.660802)">
                         <text x="0px" y="0px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:13px;fill:rgb(10,105,199);">N</text>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1304,11347L1151,11081" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1304,11347L1151,11081" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1336,11292L1215,11081" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1336,11292L1215,11081" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1612,11347L1304,11347" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1612,11347L1304,11347" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1697,11199L1612,11347" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1697,11199L1612,11347" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1649,11171L1580,11292" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1649,11171L1580,11292" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1612,10815L1704,10975" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1612,10815L1704,10975" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1304,10815L1612,10815" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1304,10815L1612,10815" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1336,10870L1580,10870" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1336,10870L1580,10870" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1151,11081L1304,10815" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1151,11081L1304,10815" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1151,11613L1304,11347" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1151,11613L1304,11347" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1045,11907L1199,11641" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1045,11907L1199,11641" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M997,11879L1151,11613" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M997,11879L1151,11613" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M949,11852L1103,11586" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M949,11852L1103,11586" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M844,12145L997,11879" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M844,12145L997,11879" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(-1.058071,1.832632,-1.837368,-1.060805,824.04816,1677.754415)">
                         <text x="0px" y="0px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:13px;fill:rgb(10,105,199);">N</text>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M536,12145L844,12145" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M536,12145L844,12145" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M568,12201L812,12201" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M568,12201L812,12201" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M383,12411L536,12145" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M383,12411L536,12145" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M536,12677L383,12411" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M536,12677L383,12411" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M568,12622L447,12411" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M568,12622L447,12411" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M844,12677L536,12677" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M844,12677L536,12677" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M929,12529L844,12677" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M929,12529L844,12677" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M881,12501L812,12622" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M881,12501L812,12622" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M844,12145L936,12305" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M844,12145L936,12305" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M997,12943L844,12677" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M997,12943L844,12677" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1199,13182L1045,12916" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1199,13182L1045,12916" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1151,13209L997,12943" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1151,13209L997,12943" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1103,13237L949,12971" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1103,13237L949,12971" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1304,13475L1151,13209" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1304,13475L1151,13209" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(-1.058071,1.832632,-1.837368,-1.060805,925.622963,1853.848028)">
                         <text x="0px" y="0px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:13px;fill:rgb(10,105,199);">N</text>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1151,13741L1304,13475" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1151,13741L1304,13475" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1215,13741L1336,13531" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1215,13741L1336,13531" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1304,14007L1151,13741" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1304,14007L1151,13741" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1612,14007L1304,14007" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1612,14007L1304,14007" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1580,13952L1336,13952" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1580,13952L1336,13952" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1697,13859L1612,14007" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1697,13859L1612,14007" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1612,13475L1704,13635" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1612,13475L1704,13635" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1580,13531L1656,13663" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1580,13531L1656,13663" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                     <g transform="matrix(0.132259,0,0,0.132601,699.020362,41.572463)">
-                        <path d="M1304,13475L1612,13475" style="fill:none;stroke:black;stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
+                        <path d="M1304,13475L1612,13475" style="fill:none;stroke:var(--ts-primary);stroke-width:40.02px;stroke-linejoin:miter;stroke-miterlimit:2;"/>
                     </g>
                 </g>
             </g>

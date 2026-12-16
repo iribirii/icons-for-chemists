@@ -1,52 +1,66 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 239 156" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <style type="text/css"><![CDATA[
+      /* tikzschemes colour tokens — change --ts-primary / --ts-secondary to recolour. */
+      :root {
+        --ts-primary: #000000;
+        --ts-secondary: #ffffff;
+        --ts-mix-5: color-mix(in srgb, var(--ts-primary) 5%, var(--ts-secondary));
+        --ts-mix-16: color-mix(in srgb, var(--ts-primary) 16%, var(--ts-secondary));
+        --ts-mix-24: color-mix(in srgb, var(--ts-primary) 24%, var(--ts-secondary));
+        --ts-mix-44: color-mix(in srgb, var(--ts-primary) 44%, var(--ts-secondary));
+        --ts-mix-66: color-mix(in srgb, var(--ts-primary) 66%, var(--ts-secondary));
+
+      }
+    ]]></style>
+
     <g transform="matrix(1,0,0,1,-4091.496477,-1781.977208)">
         <g transform="matrix(1.107236,0,0,2.024109,1053.248897,0)">
             <g id="charges" transform="matrix(1.50944,0,0,0.250417,8.762332,361.439068)">
                 <g transform="matrix(0.801585,0,0,0.801585,369.111936,424.11366)">
                     <g transform="matrix(0,4.431573,-1.344004,0,2501.263076,-5137.89402)">
-                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:var(--ts-primary);stroke-width:4.46px;"/>
                     </g>
                     <g transform="matrix(-1.163942,-2.215787,0.672002,-3.837855,3412.60273,7617.700338)">
-                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:var(--ts-primary);stroke-width:4.46px;"/>
                     </g>
                     <g transform="matrix(1.163942,-2.215787,0.672002,3.837855,-393.292226,4122.228062)">
-                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:var(--ts-primary);stroke-width:4.46px;"/>
                     </g>
                     <g transform="matrix(0,4.431573,-1.344004,0,2501.263076,-4857.934296)">
-                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:var(--ts-primary);stroke-width:4.46px;"/>
                     </g>
                     <g transform="matrix(-1.163942,-2.215787,0.672002,-3.837855,3486.133456,7757.6802)">
-                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:var(--ts-primary);stroke-width:4.46px;"/>
                     </g>
                     <g transform="matrix(1.163942,-2.215787,0.672002,3.837855,-319.761501,3982.2482)">
-                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:var(--ts-primary);stroke-width:4.46px;"/>
                     </g>
                     <g transform="matrix(0,4.431573,-1.344004,0,2574.793801,-4997.914158)">
-                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                        <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:var(--ts-primary);stroke-width:4.46px;"/>
                     </g>
                 </g>
                 <g transform="matrix(1.177416,0,-0,3.882285,131.731583,1669.19868)">
-                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:rgb(237,237,237);stroke:black;stroke-width:3.9px;"/>
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:var(--ts-mix-5);stroke:var(--ts-primary);stroke-width:3.9px;"/>
                 </g>
                 <g transform="matrix(1.177416,0,-0,3.882285,112.084548,1781.4044)">
-                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:rgb(193,193,193);stroke:black;stroke-width:3.9px;"/>
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:var(--ts-mix-24);stroke:var(--ts-primary);stroke-width:3.9px;"/>
                 </g>
                 <g transform="matrix(1.177416,0,-0,3.882285,131.731583,1893.610121)">
-                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:rgb(237,237,237);stroke:black;stroke-width:3.9px;"/>
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:var(--ts-mix-5);stroke:var(--ts-primary);stroke-width:3.9px;"/>
                 </g>
                 <g transform="matrix(1.177416,0,-0,3.882285,171.025654,1893.610121)">
-                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:rgb(214,214,214);stroke:black;stroke-width:3.9px;"/>
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:var(--ts-mix-16);stroke:var(--ts-primary);stroke-width:3.9px;"/>
                 </g>
                 <g transform="matrix(1.177416,0,-0,3.882285,190.67269,1781.4044)">
-                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:rgb(142,142,142);stroke:black;stroke-width:3.9px;"/>
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:var(--ts-mix-44);stroke:var(--ts-primary);stroke-width:3.9px;"/>
                 </g>
                 <g transform="matrix(1.177416,0,-0,3.882285,229.966761,1781.4044)">
-                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:rgb(90,90,90);stroke:black;stroke-width:3.9px;"/>
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:var(--ts-mix-66);stroke:var(--ts-primary);stroke-width:3.9px;"/>
                 </g>
                 <g transform="matrix(1.177416,0,-0,3.882285,171.025654,1669.19868)">
-                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:rgb(214,214,214);stroke:black;stroke-width:3.9px;"/>
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="fill:var(--ts-mix-16);stroke:var(--ts-primary);stroke-width:3.9px;"/>
                 </g>
             </g>
         </g>
