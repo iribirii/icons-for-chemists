@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 203 149" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-3271.633958,-1788.58923)">
+        <g transform="matrix(1.107236,0,0,2.024109,1053.248897,0)">
+            <g id="library_metal" transform="matrix(0.756453,0,0,0.413798,1607.324742,496.746249)">
+                <path d="M644.773,960.014C644.773,964.687 640.984,968.476 636.311,968.476C620.074,968.476 586.139,968.476 586.139,968.476L586.139,947.183C586.139,942.509 589.927,938.721 594.601,938.721C605.732,938.721 625.18,938.721 636.311,938.721C640.984,938.721 644.773,942.509 644.773,947.183C644.773,951.202 644.773,955.994 644.773,960.014Z" style="fill:white;stroke:black;stroke-width:7.46px;"/>
+                <g transform="matrix(1,0,0,1,47.086624,0)">
+                    <path d="M656.321,960.014C656.321,964.687 652.532,968.476 647.858,968.476C631.621,968.476 597.686,968.476 597.686,968.476L597.686,947.183C597.686,942.509 601.475,938.721 606.149,938.721C617.279,938.721 636.727,938.721 647.858,938.721C652.532,938.721 656.321,942.509 656.321,947.183C656.321,951.202 656.321,955.994 656.321,960.014Z" style="fill:white;stroke:black;stroke-width:7.46px;"/>
+                </g>
+                <path d="M762.149,958.396L762.149,1108.004L527.505,1108.004L527.505,947.183C527.505,942.509 531.293,938.721 535.967,938.721C547.098,938.721 566.546,938.721 577.677,938.721C579.921,938.721 582.073,939.612 583.66,941.199C585.247,942.786 586.139,944.939 586.139,947.183C586.139,948.095 586.139,949.022 586.139,949.934C586.139,952.178 587.03,954.33 588.617,955.917C590.204,957.504 592.357,958.396 594.601,958.396C629.719,958.396 762.149,958.396 762.149,958.396Z" style="fill:white;stroke:black;stroke-width:7.46px;"/>
+                <g>
+                    <g transform="matrix(1.391377,0,0,1.391377,44.35907,-2580.915786)">
+                        <circle cx="398.731" cy="2585.879" r="23.927" style="fill:rgb(168,168,168);stroke:black;stroke-width:2.25px;"/>
+                    </g>
+                    <g transform="matrix(1.254926,0,0,1.254926,112.780388,-2228.906832)">
+                        <g transform="matrix(0.997423,0,0,1,0.944067,0)">
+                            <text x="366.298px" y="2597.943px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:31.713px;"><tspan style="letter-spacing:1.5px">M</tspan>1</text>
+                        </g>
+                    </g>
+                </g>
+                <g transform="matrix(1,0,0,1,95.960018,39.636682)">
+                    <g transform="matrix(1.391377,0,0,1.391377,44.35907,-2580.915786)">
+                        <circle cx="398.731" cy="2585.879" r="23.927" style="fill:rgb(84,84,84);stroke:black;stroke-width:2.25px;"/>
+                    </g>
+                    <g transform="matrix(1.254926,0,0,1.254926,110.432059,-2228.906832)">
+                        <g transform="matrix(0.997423,0,0,1,0.944312,0)">
+                            <text x="366.393px" y="2597.943px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:31.713px;"><tspan style="letter-spacing:1.5px">M</tspan>2</text>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

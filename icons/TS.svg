@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 166 155" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-3707.97,-851.366)">
+        <g transform="matrix(1,0,0,1,1233.14,-21.609)">
+            <g id="TS" transform="matrix(1.04265,0,0,0.316214,304.302,371.031)">
+                <g transform="matrix(0.959094,0,0,3.16241,0,-196.603)">
+                    <path d="M2246.07,648.448L2274.41,623.818" style="fill:none;stroke:rgb(184,184,184);stroke-width:6.25px;stroke-dasharray:0,9.38,0,0;"/>
+                </g>
+                <g>
+                    <g transform="matrix(1.17742,0,0,3.88228,424.195,1298.55)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(-0.588708,-3.36216,1.01967,-1.94114,2833.76,7097.18)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(1.344,0,0,4.43157,-60.6896,-275.421)">
+                        <path d="M1634.92,491.867L1634.92,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                    </g>
+                    <g transform="matrix(-0.672002,-3.83785,1.16394,-2.21579,2662.81,9268.77)">
+                        <path d="M1634.92,491.867L1634.92,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                    </g>
+                    <g transform="matrix(-0.672002,3.83785,-1.16394,-2.21579,3802.65,-3263.34)">
+                        <path d="M1634.92,491.867L1634.92,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                    </g>
+                    <g transform="matrix(-0.672002,3.83785,-1.16394,-2.21579,3811.62,-3292.92)">
+                        <path d="M1634.92,491.867L1634.92,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                    </g>
+                    <g transform="matrix(1.86259,0,0,6.14151,-572.333,1201.73)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(1.86259,0,0,6.14151,-516.769,1307.5)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                </g>
+                <g>
+                    <g transform="matrix(0.832559,2.74519,-0.832559,2.74519,1112.08,-2678.3)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(1.17742,0,0,3.88228,480.606,1298.55)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(0.950354,3.1336,-0.950354,3.1336,1106.75,-4921.79)">
+                        <path d="M1634.92,491.867L1634.92,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

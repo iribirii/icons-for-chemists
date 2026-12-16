@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 269 166" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-3769.210499,-1772.701036)">
+        <g transform="matrix(1.107236,0,0,2.024109,1053.248897,0)">
+            <g id="FF" transform="matrix(1.766818,0,0,0.293117,-719.055825,269.45157)">
+                <g transform="matrix(0.04169,4.429441,-1.343357,0.137465,2400.348778,-5152.96865)">
+                    <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                </g>
+                <g transform="matrix(0.04169,4.429441,-0.673666,0.068936,2083.162513,-5161.694434)">
+                    <g transform="matrix(0.011798,-0.758063,0.380153,0.023526,1624.112789,527.809031)">
+                        <path d="M54.301,20.481L48.248,26.922L54.689,32.975" style="fill:none;stroke:rgb(168,168,168);stroke-width:8.33px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                        <path d="M89.875,19.377L96.316,25.43L90.262,31.871" style="fill:none;stroke:rgb(168,168,168);stroke-width:8.33px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                        <path d="M48.248,26.922L96.316,25.43" style="fill:none;stroke:rgb(168,168,168);stroke-width:8.33px;"/>
+                    </g>
+                </g>
+                <g transform="matrix(1.286793,-1.279204,0.387956,4.242933,-423.720692,2310.583636)">
+                    <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                </g>
+                <g transform="matrix(0.04169,4.429441,-1.343357,0.137465,2463.495773,-5003.228012)">
+                    <path d="M1634.917,491.867L1634.917,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                </g>
+                <g transform="matrix(0.857984,2.658715,-0.806333,2.829023,652.138203,-2034.103662)">
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                </g>
+                <g transform="matrix(1.00092,-2.0445,0.620054,3.300326,344.214893,4902.135778)">
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                </g>
+                <g transform="matrix(1.146202,0.888003,-0.269313,3.779363,220.510301,427.507714)">
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                </g>
+                <g transform="matrix(-0.556795,3.420752,-1.037443,-1.835916,2848.394641,-2464.015689)">
+                    <circle cx="1454.413" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                </g>
+                <g transform="matrix(0.58535,-0.408782,0.072055,1.121771,988.541266,1671.740532)">
+                    <g transform="matrix(0.835786,0.304567,-0.177017,1.438017,1277.407216,819.278182)">
+                        <path d="M105.621,78.789L109.617,80.679L107.727,84.674" style="fill:none;stroke:rgb(168,168,168);stroke-width:8.33px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                        <path d="M150.873,72.277C160.534,71.778 167.133,72.899 167.709,75.618C168.661,80.115 152.798,87.288 132.306,91.629C111.814,95.969 94.404,95.842 93.452,91.346C92.832,88.418 99.342,84.355 109.617,80.679" style="fill:none;stroke:rgb(168,168,168);stroke-width:8.33px;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0.4603,-0,-0,1.517744,1216.742701,786.767215)">
+                    <g transform="matrix(1.110522,0,0,1.110522,1256.923798,844.565826)">
+                        <path d="M154.139,96.542L147.889,102.792L154.139,109.042" style="fill:none;stroke:rgb(168,168,168);stroke-width:8.33px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                        <path d="M185.464,116.481L182.455,124.792L174.145,121.783" style="fill:none;stroke:rgb(168,168,168);stroke-width:8.33px;stroke-linejoin:miter;stroke-miterlimit:10;"/>
+                        <path d="M147.889,102.792C163.173,102.792 176.37,111.8 182.455,124.792" style="fill:none;stroke:rgb(168,168,168);stroke-width:8.33px;"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

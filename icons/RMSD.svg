@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 148 144" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-3902.16,-867.386)">
+        <g transform="matrix(1,0,0,1,1233.14,-21.609)">
+            <g id="RMSD" transform="matrix(1.67131,0,0,0.506872,-367.3,-179.369)">
+                <g transform="matrix(0.628138,2.56563,-0.235982,0.628138,1220.27,-3934.39)">
+                    <g transform="matrix(0.950354,3.1336,-0.950354,3.1336,745.781,-4429.15)">
+                        <path d="M1651.36,500.881L1634.92,455.394" style="fill:none;stroke:rgb(184,184,184);stroke-width:4.46px;"/>
+                    </g>
+                    <g transform="matrix(1.16394,-2.21579,0.672002,3.83785,-342.227,3995.93)">
+                        <path d="M1643.81,491.438L1634.92,455.394" style="fill:none;stroke:rgb(184,184,184);stroke-width:4.46px;"/>
+                    </g>
+                    <g transform="matrix(1.17742,-6.53597e-17,1.07755e-16,3.88228,126.691,1870.95)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="fill:rgb(184,184,184);stroke:rgb(184,184,184);stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(0.304738,-3.75,1.1373,1.00481,1328,7578.76)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="fill:rgb(184,184,184);stroke:rgb(184,184,184);stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(1.17742,-6.53597e-17,0,3.88228,154.296,1676.9)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="fill:rgb(184,184,184);stroke:rgb(184,184,184);stroke-width:3.9px;"/>
+                    </g>
+                </g>
+                <g>
+                    <g transform="matrix(0.959094,0,0,3.16241,0,-196.603)">
+                        <path d="M1907.2,769.968L1911.3,743.236" style="fill:none;stroke:rgb(233,233,233);stroke-width:2.08px;stroke-dasharray:0,3.13,0,0;"/>
+                    </g>
+                    <g transform="matrix(0.959094,0,0,3.16241,0,-196.603)">
+                        <path d="M1973.03,753.82L1962.39,741.651" style="fill:none;stroke:rgb(233,233,233);stroke-width:2.08px;stroke-dasharray:0,3.13,0,0;"/>
+                    </g>
+                    <g transform="matrix(0.959094,0,0,3.16241,0,-196.603)">
+                        <path d="M1966.48,805.432L1950.7,791.406" style="fill:none;stroke:rgb(233,233,233);stroke-width:2.08px;stroke-dasharray:0,3.13,0,0;"/>
+                    </g>
+                </g>
+                <g transform="matrix(0.728701,2.25809,-0.207695,0.728701,962.346,-3612.08)">
+                    <g transform="matrix(0.950354,3.1336,-0.950354,3.1336,745.781,-4429.15)">
+                        <path d="M1634.92,491.867L1634.92,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                    </g>
+                    <g transform="matrix(1.16394,-2.21579,0.672002,3.83785,-342.227,3995.93)">
+                        <path d="M1634.92,491.867L1634.92,455.394" style="fill:none;stroke:black;stroke-width:4.46px;"/>
+                    </g>
+                    <g transform="matrix(1.17742,0,0,3.88228,119.633,1791.19)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(0.304738,-3.75,1.1373,1.00481,1317.93,7600.11)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                    <g transform="matrix(1.17742,0,0,3.88228,154.296,1676.9)">
+                        <circle cx="1454.41" cy="114.402" r="8.623" style="stroke:black;stroke-width:3.9px;"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
